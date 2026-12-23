@@ -63,6 +63,7 @@ set(TPLGS
 	"qcs615/TALOS-EVK\;TALOS-EVK\;qcom/qcs615\;"
 	"shikra/shikra-cqs-evk\;shikra-cqs-evk\;qcom/shikra\;"
 	"shikra/shikra-iqs-evk\;shikra-iqs-evk\;qcom/shikra\;"
+	"motorola-bronco\;motorola-bronco\;qcom/sm8475\;"
   )
 
 # The list of directories to skip when synchronizing to linux-firmware
